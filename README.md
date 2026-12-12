@@ -13,8 +13,8 @@
 
 I'm a **BS Software Engineering** student at **NIIT**, interested in **Cloud, AI and Cybersecurity**. I enjoy programming and problem solving, and I learn by building team projects, from low-level x86 Assembly to C++ simulations.
 
-- 🔭 Exploring Cloud, AI and Cybersecurity
-- 🤝 Open to internships and collaboration
+- Exploring Cloud, AI and Cybersecurity
+- Open to internships and collaboration
 
 ## Skills
 
