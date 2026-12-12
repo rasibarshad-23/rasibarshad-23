@@ -9,17 +9,42 @@
 
 </div>
 
-## About
+## About Me
 
-I'm **Rasib Arshad**, a **BS Software Engineering** student at **NIIT**. I'm interested in **Cloud, AI, Cybersecurity, programming and problem solving**.
+I'm a **BS Software Engineering** student at **NIIT**, interested in **Cloud, AI and Cybersecurity**. I enjoy programming and problem solving, and I learn by building team projects, from low-level x86 Assembly to C++ simulations.
 
-## Focus Areas
+- 🔭 Exploring Cloud, AI and Cybersecurity
+- 🤝 Open to internships and collaboration
 
-![Cloud](https://img.shields.io/badge/Cloud-0a0e13?style=flat-square&logo=icloud&logoColor=4FD1C5&color=0a0e13)
-![AI](https://img.shields.io/badge/AI-0a0e13?style=flat-square&logoColor=e8a33d&color=0a0e13)
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-0a0e13?style=flat-square&logo=hackthebox&logoColor=4FD1C5&color=0a0e13)
-![Programming](https://img.shields.io/badge/Programming-0a0e13?style=flat-square&logo=gnubash&logoColor=e8a33d&color=0a0e13)
-![Problem Solving](https://img.shields.io/badge/Problem%20Solving-0a0e13?style=flat-square&logo=leetcode&logoColor=4FD1C5&color=0a0e13)
+## Skills
+
+**Languages**<br>
+![C++](https://img.shields.io/badge/C%2B%2B-0a0e13?style=flat-square&logo=cplusplus&logoColor=4FD1C5)
+![x86 Assembly (MASM)](https://img.shields.io/badge/x86%20Assembly%20(MASM)-0a0e13?style=flat-square)
+
+**Tools and Libraries**<br>
+![SFML](https://img.shields.io/badge/SFML-0a0e13?style=flat-square&logo=sfml&logoColor=e8a33d)
+![Irvine32](https://img.shields.io/badge/Irvine32-0a0e13?style=flat-square)
+![Git](https://img.shields.io/badge/Git-0a0e13?style=flat-square&logo=git&logoColor=e8a33d)
+![GitHub](https://img.shields.io/badge/GitHub-0a0e13?style=flat-square&logo=github&logoColor=4FD1C5)
+
+**Interests**<br>
+![Cloud](https://img.shields.io/badge/Cloud-0a0e13?style=flat-square&logo=icloud&logoColor=4FD1C5)
+![AI](https://img.shields.io/badge/AI-0a0e13?style=flat-square)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-0a0e13?style=flat-square&logo=hackthebox&logoColor=4FD1C5)
+![Problem Solving](https://img.shields.io/badge/Problem%20Solving-0a0e13?style=flat-square&logo=leetcode&logoColor=e8a33d)
+
+## Featured Work
+
+### 🔐 [Vault Management System](https://github.com/fatima-batool631/vault-system-asm)
+*Team project · x86 Assembly (MASM, Irvine32) and C++*
+
+A vault application with account registration, email, PIN and backup code login, item management and file storage. My commits include the initial vault data structures.
+
+### 🛸 [Drone Mission Planning Simulator](https://github.com/Moosa0320/AI-DSA)
+*Team project · C++ and SFML · Data Structures and Algorithms*
+
+A visual drone mission simulator with target selection by priority, path finding on a base network, fuel tracking, live weather data and a mission report.
 
 ## GitHub Stats
 
