@@ -4,6 +4,7 @@
 
 ![Location](https://img.shields.io/badge/Location-Lahore%2C%20Pakistan-10161d?style=flat-square&labelColor=0a0e13&color=4FD1C5)
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-View_my_work-0a0e13?style=for-the-badge&logo=vercel&logoColor=4FD1C5)](PORTFOLIO_URL)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a0e13?style=for-the-badge&logoColor=4FD1C5)](https://www.linkedin.com/in/rasib-arshad)
 [![Email](https://img.shields.io/badge/Email-Contact_me-0a0e13?style=for-the-badge&logo=gmail&logoColor=e8a33d)](mailto:rasibarshad01@gmail.com)
 
@@ -71,19 +72,6 @@ A simulation of autonomous navigation, target prioritization, obstacle avoidance
 | **Space Mission Control** | C++ simulation using abstraction, encapsulation, inheritance and polymorphism |
 | **Learning Management System** | Requirements, architecture, UML and test design |
 | **Library Management System** | C++ console application with file handling |
-| [**Portfolio Website**](https://github.com/rasibarshad-23/rasib-portfolio) | React, Vite, Framer Motion |
-
-## Certifications and Achievements
-
-| Title | Issuer | Date |
-| --- | --- | --- |
-| [AWS Security and Cost Management Concepts](https://www.datacamp.com/completed/statement-of-accomplishment/course/6a77d227938e4fb39b51fcd0ab39b1b954ea4df5) | DataCamp | Sep 2026 |
-| [AWS Cloud Technology and Services Concepts](https://www.datacamp.com/completed/statement-of-accomplishment/course/cac8910370def606f9ccfae27bb2da5fa0edfc61) | DataCamp | Aug 2026 |
-| [AWS Concepts](https://www.datacamp.com/completed/statement-of-accomplishment/course/3bb5db74e886da4205b9fb36bfff358b9ae1dd8a) | DataCamp | Aug 2026 |
-| Generative AI Application Developer | HEC Pakistan | Mar 2026 |
-| Social Welfare | Waduha Welfare Organization | Mar 2026 |
-| Riphah Computing Challenge Cup 2k25 | Riphah International University | Nov 2025 |
-| Google Soft Skills Program | PAFLA | Dec 2024 |
 
 ## Leadership
 
