@@ -21,57 +21,47 @@ I'm especially interested in how software can be made more useful, reliable and 
 **Programming**<br>
 ![C++](https://img.shields.io/badge/C%2B%2B-0a0e13?style=flat-square&logo=cplusplus&logoColor=4FD1C5)
 ![Python](https://img.shields.io/badge/Python-0a0e13?style=flat-square&logo=python&logoColor=4FD1C5)
-![x86 Assembly](https://img.shields.io/badge/x86%20Assembly-0a0e13?style=flat-square)
+![x86 Assembly](https://img.shields.io/badge/x86%20Assembly-0a0e13?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM0RkQxQzUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiA%2BIDxwYXRoIGQ9Ik0xMiAyMHYyIiAvPiA8cGF0aCBkPSJNMTIgMnYyIiAvPiA8cGF0aCBkPSJNMTcgMjB2MiIgLz4gPHBhdGggZD0iTTE3IDJ2MiIgLz4gPHBhdGggZD0iTTIgMTJoMiIgLz4gPHBhdGggZD0iTTIgMTdoMiIgLz4gPHBhdGggZD0iTTIgN2gyIiAvPiA8cGF0aCBkPSJNMjAgMTJoMiIgLz4gPHBhdGggZD0iTTIwIDE3aDIiIC8%2BIDxwYXRoIGQ9Ik0yMCA3aDIiIC8%2BIDxwYXRoIGQ9Ik03IDIwdjIiIC8%2BIDxwYXRoIGQ9Ik03IDJ2MiIgLz4gPHJlY3QgeD0iNCIgeT0iNCIgd2lkdGg9IjE2IiBoZWlnaHQ9IjE2IiByeD0iMiIgLz4gPHJlY3QgeD0iOCIgeT0iOCIgd2lkdGg9IjgiIGhlaWdodD0iOCIgcng9IjEiIC8%2BIDwvc3ZnPg%3D%3D)
 
 **AI and Algorithms**<br>
-![Data Structures](https://img.shields.io/badge/Data%20Structures-0a0e13?style=flat-square)
-![Pathfinding](https://img.shields.io/badge/Pathfinding-0a0e13?style=flat-square)
-![Generative AI](https://img.shields.io/badge/Generative%20AI-0a0e13?style=flat-square)
+![Data Structures](https://img.shields.io/badge/Data%20Structures-0a0e13?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM0RkQxQzUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiA%2BIDxyZWN0IHg9IjE2IiB5PSIxNiIgd2lkdGg9IjYiIGhlaWdodD0iNiIgcng9IjEiIC8%2BIDxyZWN0IHg9IjIiIHk9IjE2IiB3aWR0aD0iNiIgaGVpZ2h0PSI2IiByeD0iMSIgLz4gPHJlY3QgeD0iOSIgeT0iMiIgd2lkdGg9IjYiIGhlaWdodD0iNiIgcng9IjEiIC8%2BIDxwYXRoIGQ9Ik01IDE2di0zYTEgMSAwIDAgMSAxLTFoMTJhMSAxIDAgMCAxIDEgMXYzIiAvPiA8cGF0aCBkPSJNMTIgMTJWOCIgLz4gPC9zdmc%2B)
+![Pathfinding](https://img.shields.io/badge/Pathfinding-0a0e13?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM0RkQxQzUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiA%2BIDxwYXRoIGQ9Ik05IDVoOC41YTEgMSAwIDAgMSAwIDdoLTExYTEgMSAwIDAgMCAwIDdIMTUiIC8%2BIDxjaXJjbGUgY3g9IjE4IiBjeT0iMTkiIHI9IjMiIC8%2BIDxjaXJjbGUgY3g9IjYiIGN5PSI1IiByPSIzIiAvPiA8L3N2Zz4%3D)
+![Generative AI](https://img.shields.io/badge/Generative%20AI-0a0e13?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM0RkQxQzUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiA%2BIDxwYXRoIGQ9Ik0xMS4wMTcgMi44MTRhMSAxIDAgMCAxIDEuOTY2IDBsMS4wNTEgNS41NThhMiAyIDAgMCAwIDEuNTk0IDEuNTk0bDUuNTU4IDEuMDUxYTEgMSAwIDAgMSAwIDEuOTY2bC01LjU1OCAxLjA1MWEyIDIgMCAwIDAtMS41OTQgMS41OTRsLTEuMDUxIDUuNTU4YTEgMSAwIDAgMS0xLjk2NiAwbC0xLjA1MS01LjU1OGEyIDIgMCAwIDAtMS41OTQtMS41OTRsLTUuNTU4LTEuMDUxYTEgMSAwIDAgMSAwLTEuOTY2bDUuNTU4LTEuMDUxYTIgMiAwIDAgMCAxLjU5NC0xLjU5NHoiIC8%2BIDxwYXRoIGQ9Ik0yMCAydjQiIC8%2BIDxwYXRoIGQ9Ik0yMiA0aC00IiAvPiA8Y2lyY2xlIGN4PSI0IiBjeT0iMjAiIHI9IjIiIC8%2BIDwvc3ZnPg%3D%3D)
 
 **Cloud**<br>
-![AWS](https://img.shields.io/badge/AWS-0a0e13?style=flat-square)
-![Cloud Security](https://img.shields.io/badge/Cloud%20Security-0a0e13?style=flat-square)
-![Cost Management](https://img.shields.io/badge/Cost%20Management-0a0e13?style=flat-square)
+![AWS](https://img.shields.io/badge/AWS-0a0e13?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM0RkQxQzUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiA%2BIDxwYXRoIGQ9Ik0xNy41IDE5SDlhNyA3IDAgMSAxIDYuNzEtOWgxLjc5YTQuNSA0LjUgMCAxIDEgMCA5IiAvPiA8L3N2Zz4%3D)
+![Cloud Security](https://img.shields.io/badge/Cloud%20Security-0a0e13?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM0RkQxQzUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiA%2BIDxwYXRoIGQ9Ik0yMCAxM2MwIDUtMy41IDcuNS03LjY2IDguOTVhMSAxIDAgMCAxLS42Ny0uMDFDNy41IDIwLjUgNCAxOCA0IDEzVjZhMSAxIDAgMCAxIDEtMWMyIDAgNC41LTEuMiA2LjI0LTIuNzJhMS4xNyAxLjE3IDAgMCAxIDEuNTIgMEMxNC41MSAzLjgxIDE3IDUgMTkgNWExIDEgMCAwIDEgMSAxeiIgLz4gPHBhdGggZD0ibTkgMTIgMiAyIDQtNCIgLz4gPC9zdmc%2B)
+![Cost Management](https://img.shields.io/badge/Cost%20Management-0a0e13?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM0RkQxQzUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiA%2BIDxwYXRoIGQ9Ik0xOSA3VjRhMSAxIDAgMCAwLTEtMUg1YTIgMiAwIDAgMCAwIDRoMTVhMSAxIDAgMCAxIDEgMXY0aC0zYTIgMiAwIDAgMCAwIDRoM2ExIDEgMCAwIDAgMS0xdi0yYTEgMSAwIDAgMC0xLTEiIC8%2BIDxwYXRoIGQ9Ik0zIDV2MTRhMiAyIDAgMCAwIDIgMmgxNWExIDEgMCAwIDAgMS0xdi00IiAvPiA8L3N2Zz4%3D)
 
 **Security**<br>
-![Vulnerability Analysis](https://img.shields.io/badge/Vulnerability%20Analysis-0a0e13?style=flat-square)
-![CVSS](https://img.shields.io/badge/CVSS-0a0e13?style=flat-square)
+![Vulnerability Analysis](https://img.shields.io/badge/Vulnerability%20Analysis-0a0e13?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM0RkQxQzUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiA%2BIDxwYXRoIGQ9Ik0xMiAyMHYtOSIgLz4gPHBhdGggZD0iTTE0IDdhNCA0IDAgMCAxIDQgNHYzYTYgNiAwIDAgMS0xMiAwdi0zYTQgNCAwIDAgMSA0LTR6IiAvPiA8cGF0aCBkPSJNMTQuMTIgMy44OCAxNiAyIiAvPiA8cGF0aCBkPSJNMjEgMjFhNCA0IDAgMCAwLTMuODEtNCIgLz4gPHBhdGggZD0iTTIxIDVhNCA0IDAgMCAxLTMuNTUgMy45NyIgLz4gPHBhdGggZD0iTTIyIDEzaC00IiAvPiA8cGF0aCBkPSJNMyAyMWE0IDQgMCAwIDEgMy44MS00IiAvPiA8cGF0aCBkPSJNMyA1YTQgNCAwIDAgMCAzLjU1IDMuOTciIC8%2BIDxwYXRoIGQ9Ik02IDEzSDIiIC8%2BIDxwYXRoIGQ9Im04IDIgMS44OCAxLjg4IiAvPiA8cGF0aCBkPSJNOSA3LjEzVjZhMyAzIDAgMSAxIDYgMHYxLjEzIiAvPiA8L3N2Zz4%3D)
+![CVSS](https://img.shields.io/badge/CVSS-0a0e13?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM0RkQxQzUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiA%2BIDxwYXRoIGQ9Im0xMiAxNCA0LTQiIC8%2BIDxwYXRoIGQ9Ik0zLjM0IDE5YTEwIDEwIDAgMSAxIDE3LjMyIDAiIC8%2BIDwvc3ZnPg%3D%3D)
 ![OWASP](https://img.shields.io/badge/OWASP-0a0e13?style=flat-square&logo=owasp&logoColor=4FD1C5)
 
 **Software Engineering**<br>
-![OOP](https://img.shields.io/badge/OOP-0a0e13?style=flat-square)
-![SRS](https://img.shields.io/badge/SRS-0a0e13?style=flat-square)
+![OOP](https://img.shields.io/badge/OOP-0a0e13?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM0RkQxQzUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiA%2BIDxwYXRoIGQ9Ik0yLjk3IDEyLjkyQTIgMiAwIDAgMCAyIDE0LjYzdjMuMjRhMiAyIDAgMCAwIC45NyAxLjcxbDMgMS44YTIgMiAwIDAgMCAyLjA2IDBMMTIgMTl2LTUuNWwtNS0zeiIgLz4gPHBhdGggZD0ibTcgMTYuNS00Ljc0LTIuODUiIC8%2BIDxwYXRoIGQ9Im03IDE2LjUgNS0zIiAvPiA8cGF0aCBkPSJNNyAxNi41djUuMTciIC8%2BIDxwYXRoIGQ9Ik0xMiAxMy41VjE5bDMuOTcgMi4zOGEyIDIgMCAwIDAgMi4wNiAwbDMtMS44YTIgMiAwIDAgMCAuOTctMS43MXYtMy4yNGEyIDIgMCAwIDAtLjk3LTEuNzFMMTcgMTAuNXoiIC8%2BIDxwYXRoIGQ9Im0xNyAxNi41LTUtMyIgLz4gPHBhdGggZD0ibTE3IDE2LjUgNC43NC0yLjg1IiAvPiA8cGF0aCBkPSJNMTcgMTYuNXY1LjE3IiAvPiA8cGF0aCBkPSJNNy45NyA0LjQyQTIgMiAwIDAgMCA3IDYuMTN2NC4zN2w1IDMgNS0zVjYuMTNhMiAyIDAgMCAwLS45Ny0xLjcxbC0zLTEuOGEyIDIgMCAwIDAtMi4wNiAweiIgLz4gPHBhdGggZD0iTTEyIDggNy4yNiA1LjE1IiAvPiA8cGF0aCBkPSJtMTIgOCA0Ljc0LTIuODUiIC8%2BIDxwYXRoIGQ9Ik0xMiAxMy41VjgiIC8%2BIDwvc3ZnPg%3D%3D)
+![SRS](https://img.shields.io/badge/SRS-0a0e13?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM0RkQxQzUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiA%2BIDxwYXRoIGQ9Ik02IDIyYTIgMiAwIDAgMS0yLTJWNGEyIDIgMCAwIDEgMi0yaDhhMi40IDIuNCAwIDAgMSAxLjcwNC43MDZsMy41ODggMy41ODhBMi40IDIuNCAwIDAgMSAyMCA4djEyYTIgMiAwIDAgMS0yIDJ6IiAvPiA8cGF0aCBkPSJNMTQgMnY1YTEgMSAwIDAgMCAxIDFoNSIgLz4gPHBhdGggZD0iTTEwIDlIOCIgLz4gPHBhdGggZD0iTTE2IDEzSDgiIC8%2BIDxwYXRoIGQ9Ik0xNiAxN0g4IiAvPiA8L3N2Zz4%3D)
 ![UML](https://img.shields.io/badge/UML-0a0e13?style=flat-square&logo=uml&logoColor=4FD1C5)
-![Software Testing](https://img.shields.io/badge/Software%20Testing-0a0e13?style=flat-square)
+![Software Testing](https://img.shields.io/badge/Software%20Testing-0a0e13?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM0RkQxQzUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiA%2BIDxwYXRoIGQ9Ik0xNCAydjZhMiAyIDAgMCAwIC4yNDUuOTZsNS41MSAxMC4wOEEyIDIgMCAwIDEgMTggMjJINmEyIDIgMCAwIDEtMS43NTUtMi45Nmw1LjUxLTEwLjA4QTIgMiAwIDAgMCAxMCA4VjIiIC8%2BIDxwYXRoIGQ9Ik02LjQ1MyAxNWgxMS4wOTQiIC8%2BIDxwYXRoIGQ9Ik04LjUgMmg3IiAvPiA8L3N2Zz4%3D)
 
 **Tools**<br>
 ![Git](https://img.shields.io/badge/Git-0a0e13?style=flat-square&logo=git&logoColor=4FD1C5)
 ![GitHub](https://img.shields.io/badge/GitHub-0a0e13?style=flat-square&logo=github&logoColor=4FD1C5)
 ![SFML](https://img.shields.io/badge/SFML-0a0e13?style=flat-square&logo=sfml&logoColor=4FD1C5)
-![MASM](https://img.shields.io/badge/MASM-0a0e13?style=flat-square)
+![MASM](https://img.shields.io/badge/MASM-0a0e13?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM0RkQxQzUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiA%2BIDxyZWN0IHg9IjE0IiB5PSIxNCIgd2lkdGg9IjQiIGhlaWdodD0iNiIgcng9IjIiIC8%2BIDxyZWN0IHg9IjYiIHk9IjQiIHdpZHRoPSI0IiBoZWlnaHQ9IjYiIHJ4PSIyIiAvPiA8cGF0aCBkPSJNNiAyMGg0IiAvPiA8cGF0aCBkPSJNMTQgMTBoNCIgLz4gPHBhdGggZD0iTTYgMTRoMnY2IiAvPiA8cGF0aCBkPSJNMTQgNGgydjYiIC8%2BIDwvc3ZnPg%3D%3D)
 ![Figma](https://img.shields.io/badge/Figma-0a0e13?style=flat-square&logo=figma&logoColor=4FD1C5)
 ![Jira](https://img.shields.io/badge/Jira-0a0e13?style=flat-square&logo=jira&logoColor=4FD1C5)
 
 ## Featured Work
 
-### [Vault Management System](https://github.com/fatima-batool631/vault-system-asm)
-*x86 Assembly, MASM, Irvine32*
-
-An offline vault with PIN and backup-code authentication, XOR-based data protection, attempt limiting and binary file storage.
-
-### [Autonomous Drone Simulator](https://github.com/Moosa0320/AI-DSA)
-*C++, SFML, OpenWeather API*
-
-A simulation of autonomous navigation, target prioritization, obstacle avoidance and mission decisions using graph algorithms and data structures.
-
-### More projects
-
-| Project | What it covers |
+| Project | What it does |
 | --- | --- |
-| **SVRAS**: Software Vulnerability and Risk Analysis System | Requirements elicitation, MoSCoW, IEEE-style SRS, UML, traceability |
-| **Space Mission Control** | C++ simulation using abstraction, encapsulation, inheritance and polymorphism |
-| **Learning Management System** | Requirements, architecture, UML and test design |
-| **Library Management System** | C++ console application with file handling |
+| **[Vault Management System](https://github.com/fatima-batool631/vault-system-asm)** | Offline vault built in x86 Assembly (MASM) with PIN and backup-code authentication, XOR-based data protection, attempt limiting and binary file storage. |
+| **[Autonomous Drone Simulator](https://github.com/Moosa0320/AI-DSA)** | Interactive C++ and SFML simulation of autonomous navigation, target prioritization and obstacle avoidance using graph algorithms and classic data structures. |
+| **[SVRAS: Software Vulnerability and Risk Analysis System](https://www.rasibarshad.tech/#work)** | Requirements engineering project for vulnerability analysis, with MoSCoW prioritization, an IEEE-style SRS, UML models and requirements traceability. |
+| **[Space Mission Control](https://www.rasibarshad.tech/#work)** | Menu-driven C++ application modelling mission phases, spacecraft subsystems and crew management through core OOP principles. |
+| **[Learning Management System](https://www.rasibarshad.tech/#work)** | Software design covering enrollment, course materials, submissions, grading, progress tracking and notifications, with UML models and structured testing. |
+| **[Library Management System](https://www.rasibarshad.tech/#work)** | File-based C++ console application for managing books, issuing and returning items and storing records. |
 
 ## Leadership
 
