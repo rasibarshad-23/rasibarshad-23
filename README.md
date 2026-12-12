@@ -18,9 +18,18 @@ I'm a **BS Software Engineering** student at **NIIT**, interested in **Cloud, AI
 
 ## Skills
 
-**Languages**<br>
+**Programming Languages**<br>
 ![C++](https://img.shields.io/badge/C%2B%2B-0a0e13?style=flat-square&logo=cplusplus&logoColor=4FD1C5)
+![Python](https://img.shields.io/badge/Python-0a0e13?style=flat-square&logo=python&logoColor=e8a33d)
 ![x86 Assembly (MASM)](https://img.shields.io/badge/x86%20Assembly%20(MASM)-0a0e13?style=flat-square)
+
+**Cloud**<br>
+![Amazon Web Services (AWS)](https://img.shields.io/badge/Amazon%20Web%20Services%20(AWS)-0a0e13?style=flat-square)
+![Cloud Computing](https://img.shields.io/badge/Cloud%20Computing-0a0e13?style=flat-square&logo=icloud&logoColor=4FD1C5)
+
+**Software Engineering**<br>
+![Unified Modeling Language (UML)](https://img.shields.io/badge/Unified%20Modeling%20Language%20(UML)-0a0e13?style=flat-square&logo=uml&logoColor=e8a33d)
+![Requirements Engineering](https://img.shields.io/badge/Requirements%20Engineering-0a0e13?style=flat-square)
 
 **Tools and Libraries**<br>
 ![SFML](https://img.shields.io/badge/SFML-0a0e13?style=flat-square&logo=sfml&logoColor=e8a33d)
@@ -29,7 +38,6 @@ I'm a **BS Software Engineering** student at **NIIT**, interested in **Cloud, AI
 ![GitHub](https://img.shields.io/badge/GitHub-0a0e13?style=flat-square&logo=github&logoColor=4FD1C5)
 
 **Interests**<br>
-![Cloud](https://img.shields.io/badge/Cloud-0a0e13?style=flat-square&logo=icloud&logoColor=4FD1C5)
 ![AI](https://img.shields.io/badge/AI-0a0e13?style=flat-square)
 ![Cybersecurity](https://img.shields.io/badge/Cybersecurity-0a0e13?style=flat-square&logo=hackthebox&logoColor=4FD1C5)
 ![Problem Solving](https://img.shields.io/badge/Problem%20Solving-0a0e13?style=flat-square&logo=leetcode&logoColor=e8a33d)
