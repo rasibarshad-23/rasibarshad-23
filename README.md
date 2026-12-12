@@ -4,7 +4,7 @@
 
 ![Location](https://img.shields.io/badge/Location-Lahore%2C%20Pakistan-10161d?style=flat-square&labelColor=0a0e13&color=4FD1C5)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-View_my_work-0a0e13?style=for-the-badge&logo=vercel&logoColor=4FD1C5)](PORTFOLIO_URL)
+[![Portfolio](https://img.shields.io/badge/Portfolio-View_my_work-0a0e13?style=for-the-badge&logo=vercel&logoColor=4FD1C5)](https://www.rasibarshad.tech)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a0e13?style=for-the-badge&logoColor=4FD1C5)](https://www.linkedin.com/in/rasib-arshad)
 [![Email](https://img.shields.io/badge/Email-Contact_me-0a0e13?style=for-the-badge&logo=gmail&logoColor=e8a33d)](mailto:rasibarshad01@gmail.com)
 
