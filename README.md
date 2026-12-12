@@ -22,6 +22,9 @@ I'm especially interested in how software can be made more useful, reliable and 
 ![C++](https://img.shields.io/badge/C%2B%2B-0a0e13?style=flat-square&logo=cplusplus&logoColor=4FD1C5)
 ![Python](https://img.shields.io/badge/Python-0a0e13?style=flat-square&logo=python&logoColor=4FD1C5)
 ![x86 Assembly](https://img.shields.io/badge/x86%20Assembly-0a0e13?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM0RkQxQzUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiA%2BIDxwYXRoIGQ9Ik0xMiAyMHYyIiAvPiA8cGF0aCBkPSJNMTIgMnYyIiAvPiA8cGF0aCBkPSJNMTcgMjB2MiIgLz4gPHBhdGggZD0iTTE3IDJ2MiIgLz4gPHBhdGggZD0iTTIgMTJoMiIgLz4gPHBhdGggZD0iTTIgMTdoMiIgLz4gPHBhdGggZD0iTTIgN2gyIiAvPiA8cGF0aCBkPSJNMjAgMTJoMiIgLz4gPHBhdGggZD0iTTIwIDE3aDIiIC8%2BIDxwYXRoIGQ9Ik0yMCA3aDIiIC8%2BIDxwYXRoIGQ9Ik03IDIwdjIiIC8%2BIDxwYXRoIGQ9Ik03IDJ2MiIgLz4gPHJlY3QgeD0iNCIgeT0iNCIgd2lkdGg9IjE2IiBoZWlnaHQ9IjE2IiByeD0iMiIgLz4gPHJlY3QgeD0iOCIgeT0iOCIgd2lkdGg9IjgiIGhlaWdodD0iOCIgcng9IjEiIC8%2BIDwvc3ZnPg%3D%3D)
+![JavaScript](https://img.shields.io/badge/JavaScript-0a0e13?style=flat-square&logo=javascript&logoColor=4FD1C5)
+![HTML](https://img.shields.io/badge/HTML-0a0e13?style=flat-square&logo=html5&logoColor=4FD1C5)
+![CSS](https://img.shields.io/badge/CSS-0a0e13?style=flat-square&logo=css&logoColor=4FD1C5)
 
 **AI and Algorithms**<br>
 ![Data Structures](https://img.shields.io/badge/Data%20Structures-0a0e13?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM0RkQxQzUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiA%2BIDxyZWN0IHg9IjE2IiB5PSIxNiIgd2lkdGg9IjYiIGhlaWdodD0iNiIgcng9IjEiIC8%2BIDxyZWN0IHg9IjIiIHk9IjE2IiB3aWR0aD0iNiIgaGVpZ2h0PSI2IiByeD0iMSIgLz4gPHJlY3QgeD0iOSIgeT0iMiIgd2lkdGg9IjYiIGhlaWdodD0iNiIgcng9IjEiIC8%2BIDxwYXRoIGQ9Ik01IDE2di0zYTEgMSAwIDAgMSAxLTFoMTJhMSAxIDAgMCAxIDEgMXYzIiAvPiA8cGF0aCBkPSJNMTIgMTJWOCIgLz4gPC9zdmc%2B)
@@ -72,7 +75,7 @@ I'm especially interested in how software can be made more useful, reliable and 
 <div align="center">
 
 ![Stats](https://github-readme-stats.vercel.app/api?username=rasibarshad-23&show_icons=true&hide_border=true&bg_color=0a0e13&title_color=4FD1C5&icon_color=e8a33d&text_color=8c97a6)
-![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rasibarshad-23&layout=compact&hide_border=true&bg_color=0a0e13&title_color=4FD1C5&text_color=8c97a6)
+![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rasibarshad-23&layout=compact&langs_count=8&hide_border=true&bg_color=0a0e13&title_color=4FD1C5&text_color=8c97a6)
 
 ![Streak](https://streak-stats.demolab.com?user=rasibarshad-23&hide_border=true&background=0a0e13&ring=4FD1C5&fire=e8a33d&currStreakLabel=4FD1C5&sideLabels=8c97a6&currStreakNum=edf1f5&sideNums=edf1f5&dates=5b6472)
 
