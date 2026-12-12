@@ -30,8 +30,6 @@ I'm **Rasib Arshad**, a **BS Software Engineering** student at **NIIT**. I'm int
 
 ![Streak](https://streak-stats.demolab.com?user=rasibarshad-23&hide_border=true&background=0a0e13&ring=4FD1C5&fire=e8a33d&currStreakLabel=4FD1C5&sideLabels=8c97a6&currStreakNum=edf1f5&sideNums=edf1f5&dates=5b6472)
 
-![Activity](https://github-readme-activity-graph.vercel.app/graph?username=rasibarshad-23&bg_color=0a0e13&color=4FD1C5&line=e8a33d&point=edf1f5&hide_border=true&area=true)
-
 </div>
 
 ## Contribution Snake
