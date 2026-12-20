@@ -22,12 +22,12 @@ I'm especially interested in how software can be made more useful, reliable and 
 **Programming**
 
 <p align="left">
-<a href="#"><img src="https://api.iconify.design/logos:cplusplus.svg" width="24" height="24" alt="C++" /></a>
-<a href="#"><img src="https://api.iconify.design/logos:python.svg" width="24" height="24" alt="Python" /></a>
-<a href="#"><img src="https://api.iconify.design/mdi:memory?color=%234FD1C5" width="24" height="24" alt="x86 Assembly" /></a>
-<a href="#"><img src="https://api.iconify.design/logos:javascript.svg" width="24" height="24" alt="JavaScript" /></a>
-<a href="#"><img src="https://api.iconify.design/logos:html-5.svg" width="24" height="24" alt="HTML" /></a>
-<a href="#"><img src="https://api.iconify.design/logos:css-3.svg" width="24" height="24" alt="CSS" /></a>
+<img src="https://api.iconify.design/logos/c-plusplus.svg" width="24" height="24" alt="C++" />
+<img src="https://api.iconify.design/logos/python.svg" width="24" height="24" alt="Python" />
+<img src="https://api.iconify.design/mdi/chip.svg?color=%234FD1C5" width="24" height="24" alt="x86 Assembly" />
+<img src="https://api.iconify.design/logos/javascript.svg" width="24" height="24" alt="JavaScript" />
+<img src="https://api.iconify.design/logos/html-5.svg" width="24" height="24" alt="HTML" />
+<img src="https://api.iconify.design/logos/css-3.svg" width="24" height="24" alt="CSS" />
 <br>
 <sub>C++ · Python · x86 Assembly · JavaScript · HTML · CSS</sub>
 </p>
@@ -35,9 +35,9 @@ I'm especially interested in how software can be made more useful, reliable and 
 **AI and Algorithms**
 
 <p align="left">
-<a href="#"><img src="https://api.iconify.design/mdi:graph-outline?color=%234FD1C5" width="24" height="24" alt="Data Structures" /></a>
-<a href="#"><img src="https://api.iconify.design/mdi:map-marker-path?color=%234FD1C5" width="24" height="24" alt="Pathfinding" /></a>
-<a href="#"><img src="https://api.iconify.design/logos:openai.svg" width="24" height="24" alt="Generative AI" /></a>
+<img src="https://api.iconify.design/mdi/graph-outline.svg?color=%234FD1C5" width="24" height="24" alt="Data Structures" />
+<img src="https://api.iconify.design/mdi/map-marker-path.svg?color=%234FD1C5" width="24" height="24" alt="Pathfinding" />
+<img src="https://api.iconify.design/logos/openai-icon.svg" width="24" height="24" alt="Generative AI" />
 <br>
 <sub>Data Structures · Pathfinding · Generative AI</sub>
 </p>
@@ -45,9 +45,9 @@ I'm especially interested in how software can be made more useful, reliable and 
 **Cloud**
 
 <p align="left">
-<a href="#"><img src="https://api.iconify.design/logos:amazon-aws.svg" width="24" height="24" alt="AWS" /></a>
-<a href="#"><img src="https://api.iconify.design/mdi:cloud-lock?color=%234FD1C5" width="24" height="24" alt="Cloud Security" /></a>
-<a href="#"><img src="https://api.iconify.design/mdi:calculator-variant?color=%234FD1C5" width="24" height="24" alt="Cost Management" /></a>
+<img src="https://api.iconify.design/logos/aws.svg" width="24" height="24" alt="AWS" />
+<img src="https://api.iconify.design/mdi/cloud-lock.svg?color=%234FD1C5" width="24" height="24" alt="Cloud Security" />
+<img src="https://api.iconify.design/mdi/calculator-variant.svg?color=%234FD1C5" width="24" height="24" alt="Cost Management" />
 <br>
 <sub>AWS · Cloud Security · Cost Management</sub>
 </p>
@@ -55,9 +55,9 @@ I'm especially interested in how software can be made more useful, reliable and 
 **Security**
 
 <p align="left">
-<a href="#"><img src="https://api.iconify.design/mdi:bug-outline?color=%234FD1C5" width="24" height="24" alt="Vulnerability Analysis" /></a>
-<a href="#"><img src="https://api.iconify.design/mdi:shield-alert-outline?color=%234FD1C5" width="24" height="24" alt="CVSS" /></a>
-<a href="#"><img src="https://api.iconify.design/simple-icons:owasp.svg" width="24" height="24" alt="OWASP" /></a>
+<img src="https://api.iconify.design/mdi/bug-outline.svg?color=%234FD1C5" width="24" height="24" alt="Vulnerability Analysis" />
+<img src="https://api.iconify.design/mdi/shield-alert-outline.svg?color=%234FD1C5" width="24" height="24" alt="CVSS" />
+<img src="https://api.iconify.design/simple-icons/owasp.svg?color=%234FD1C5" width="24" height="24" alt="OWASP" />
 <br>
 <sub>Vulnerability Analysis · CVSS · OWASP</sub>
 </p>
@@ -65,10 +65,10 @@ I'm especially interested in how software can be made more useful, reliable and 
 **Software Engineering**
 
 <p align="left">
-<a href="#"><img src="https://api.iconify.design/mdi:code-braces?color=%234FD1C5" width="24" height="24" alt="OOP" /></a>
-<a href="#"><img src="https://api.iconify.design/mdi:file-document-outline?color=%234FD1C5" width="24" height="24" alt="SRS" /></a>
-<a href="#"><img src="https://api.iconify.design/mdi:graph?color=%234FD1C5" width="24" height="24" alt="UML" /></a>
-<a href="#"><img src="https://api.iconify.design/mdi:test-tube?color=%234FD1C5" width="24" height="24" alt="Software Testing" /></a>
+<img src="https://api.iconify.design/mdi/code-braces.svg?color=%234FD1C5" width="24" height="24" alt="OOP" />
+<img src="https://api.iconify.design/mdi/file-document-outline.svg?color=%234FD1C5" width="24" height="24" alt="SRS" />
+<img src="https://api.iconify.design/mdi/graph.svg?color=%234FD1C5" width="24" height="24" alt="UML" />
+<img src="https://api.iconify.design/mdi/test-tube.svg?color=%234FD1C5" width="24" height="24" alt="Software Testing" />
 <br>
 <sub>OOP · SRS · UML · Software Testing</sub>
 </p>
@@ -76,12 +76,12 @@ I'm especially interested in how software can be made more useful, reliable and 
 **Tools**
 
 <p align="left">
-<a href="#"><img src="https://api.iconify.design/logos:git-icon.svg" width="24" height="24" alt="Git" /></a>
-<a href="#"><img src="https://api.iconify.design/logos:github-icon.svg" width="24" height="24" alt="GitHub" /></a>
-<a href="#"><img src="https://api.iconify.design/mdi:gamepad-variant?color=%234FD1C5" width="24" height="24" alt="SFML" /></a>
-<a href="#"><img src="https://api.iconify.design/mdi:memory?color=%234FD1C5" width="24" height="24" alt="MASM" /></a>
-<a href="#"><img src="https://api.iconify.design/logos:figma.svg" width="24" height="24" alt="Figma" /></a>
-<a href="#"><img src="https://api.iconify.design/logos:jira.svg" width="24" height="24" alt="Jira" /></a>
+<img src="https://api.iconify.design/logos/git-icon.svg" width="24" height="24" alt="Git" />
+<img src="https://api.iconify.design/logos/github-icon.svg" width="24" height="24" alt="GitHub" />
+<img src="https://api.iconify.design/mdi/gamepad-variant.svg?color=%234FD1C5" width="24" height="24" alt="SFML" />
+<img src="https://api.iconify.design/mdi/memory.svg?color=%234FD1C5" width="24" height="24" alt="MASM" />
+<img src="https://api.iconify.design/logos/figma.svg" width="24" height="24" alt="Figma" />
+<img src="https://api.iconify.design/logos/jira.svg" width="24" height="24" alt="Jira" />
 <br>
 <sub>Git · GitHub · SFML · MASM · Figma · Jira</sub>
 </p>
