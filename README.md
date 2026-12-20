@@ -32,10 +32,12 @@ I'm especially interested in how software can be made more useful, reliable and 
 ![Pathfinding](https://img.shields.io/badge/Pathfinding-0a0e13?style=flat-square&logo=openstreetmap&logoColor=4FD1C5)
 ![Generative AI](https://img.shields.io/badge/Generative%20AI-0a0e13?style=flat-square&logo=huggingface&logoColor=4FD1C5)
 
+
 **Cloud**<br>
-<img src="https://cdn.simpleicons.org/amazonaws/FF9900" height="16" alt="AWS" /> ![AWS](https://img.shields.io/badge/AWS-0a0e13?style=flat-square&labelColor=0a0e13&color=0a0e13)
+![AWS](https://img.shields.io/badge/AWS-0a0e13?style=flat-square&logo=amazonwebservices&logoColor=FF9900)
 ![Cloud Security](https://img.shields.io/badge/Cloud%20Security-0a0e13?style=flat-square&logo=cloudflare&logoColor=4FD1C5)
-<img src="https://cdn.simpleicons.org/amazonaws/FF9900" height="16" alt="AWS Cost Management" /> ![Cost Management](https://img.shields.io/badge/Cost%20Management-0a0e13?style=flat-square&labelColor=0a0e13&color=0a0e13)
+![Cost Management](https://img.shields.io/badge/Cost%20Management-0a0e13?style=flat-square&logo=amazonwebservices&logoColor=FF9900)
+
 
 **Security**<br>
 ![Vulnerability Analysis](https://img.shields.io/badge/Vulnerability%20Analysis-0a0e13?style=flat-square&logo=owasp&logoColor=4FD1C5)
