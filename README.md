@@ -32,12 +32,10 @@ I'm especially interested in how software can be made more useful, reliable and 
 ![Pathfinding](https://img.shields.io/badge/Pathfinding-0a0e13?style=flat-square&logo=openstreetmap&logoColor=4FD1C5)
 ![Generative AI](https://img.shields.io/badge/Generative%20AI-0a0e13?style=flat-square&logo=huggingface&logoColor=4FD1C5)
 
-
 **Cloud**<br>
-<img src="https://cdn.simpleicons.org/amazonaws/FF9900" height="16" alt="AWS" /> ![AWS](https://img.shields.io/badge/AWS-0a0e13?style=flat-square&logo=amazonaws&logoColor=FF9900)
+<img src="https://cdn.simpleicons.org/amazonaws/FF9900" height="16" alt="AWS" /> ![AWS](https://img.shields.io/badge/AWS-0a0e13?style=flat-square&labelColor=0a0e13&color=0a0e13)
 ![Cloud Security](https://img.shields.io/badge/Cloud%20Security-0a0e13?style=flat-square&logo=cloudflare&logoColor=4FD1C5)
-<img src="https://cdn.simpleicons.org/amazonaws/FF9900" height="16" alt="AWS Cost Management" /> ![Cost Management](https://img.shields.io/badge/Cost%20Management-0a0e13?style=flat-square&logo=amazonaws&logoColor=FF9900)
-
+<img src="https://cdn.simpleicons.org/amazonaws/FF9900" height="16" alt="AWS Cost Management" /> ![Cost Management](https://img.shields.io/badge/Cost%20Management-0a0e13?style=flat-square&labelColor=0a0e13&color=0a0e13)
 
 **Security**<br>
 ![Vulnerability Analysis](https://img.shields.io/badge/Vulnerability%20Analysis-0a0e13?style=flat-square&logo=owasp&logoColor=4FD1C5)
@@ -72,19 +70,16 @@ I'm especially interested in how software can be made more useful, reliable and 
 
 **Head, Al-Muhsineen Islamic Society**, NASTP Institute of Information Technology
 
-
 ## GitHub Stats
 
 <div align="center">
 
-<p>
-<img src="https://github-readme-stats.vercel.app/api?username=rasibarshad-23&custom_title=GitHub+Stats&show_icons=true&rank_icon=github&hide_border=true&bg_color=0a0e13&title_color=4FD1C5&icon_color=e8a33d&text_color=8c97a6" width="49%" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rasibarshad-23&layout=compact&langs_count=10&hide_border=true&bg_color=0a0e13&title_color=4FD1C5&text_color=8c97a6" width="49%" alt="Most Used Languages" />
-</p>
+<img src="https://github-readme-stats.vercel.app/api?username=rasibarshad-23&custom_title=GitHub+Stats&show_icons=true&rank_icon=github&hide_border=true&bg_color=0a0e13&title_color=4FD1C5&icon_color=e8a33d&text_color=8c97a6" width="49%" height="190" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rasibarshad-23&layout=compact&langs_count=10&hide_border=true&bg_color=0a0e13&title_color=4FD1C5&text_color=8c97a6" width="49%" height="190" alt="Most Used Languages" />
 
-<br>
+<br><br>
 
-<img src="https://streak-stats.demolab.com?user=rasibarshad-23&hide_border=true&background=0a0e13&ring=4FD1C5&fire=e8a33d&currStreakLabel=4FD1C5&sideLabels=8c97a6&currStreakNum=edf1f5&sideNums=edf1f5&dates=5b6472" width="78%" alt="GitHub Streak Stats" />
+<img src="https://streak-stats.demolab.com?user=rasibarshad-23&hide_border=true&background=0a0e13&ring=4FD1C5&fire=e8a33d&currStreakLabel=4FD1C5&sideLabels=8c97a6&currStreakNum=edf1f5&sideNums=edf1f5&dates=5b6472" width="49%" height="190" alt="GitHub Streak Stats" />
 
 </div>
 
