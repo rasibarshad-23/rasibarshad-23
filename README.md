@@ -17,7 +17,6 @@ I'm pursuing a **BS in Software Engineering** at the **NASTP Institute of Inform
 
 I'm especially interested in how software can be made more useful, reliable and secure. I'm currently building my foundations in **cloud technologies, AI and cybersecurity**.
 
-
 ## Skills
 
 **Programming**<br>
@@ -31,46 +30,16 @@ I'm especially interested in how software can be made more useful, reliable and 
 **AI and Algorithms**<br>
 ![Data Structures](https://img.shields.io/badge/Data%20Structures-0a0e13?style=flat-square&logo=leetcode&logoColor=4FD1C5)
 ![Pathfinding](https://img.shields.io/badge/Pathfinding-0a0e13?style=flat-square&logo=openstreetmap&logoColor=4FD1C5)
-![Generative AI](https://img.shields.io/badge/Generative%20AI-0a0e13?style=flat-square&logo=openai&logoColor=4FD1C5)
+![Generative AI](https://img.shields.io/badge/Generative%20AI-0a0e13?style=flat-square&logo=huggingface&logoColor=4FD1C5)
 
 **Cloud**<br>
-![AWS](https://img.shields.io/badge/AWS-0a0e13?style=flat-square&logo=amazonaws&logoColor=4FD1C5)
+![AWS](https://img.shields.io/badge/AWS-0a0e13?style=flat-square&logo=amazonaws&logoColor=FF9900)
 ![Cloud Security](https://img.shields.io/badge/Cloud%20Security-0a0e13?style=flat-square&logo=cloudflare&logoColor=4FD1C5)
 ![Cost Management](https://img.shields.io/badge/Cost%20Management-0a0e13?style=flat-square&logo=amazonaws&logoColor=4FD1C5)
 
 **Security**<br>
 ![Vulnerability Analysis](https://img.shields.io/badge/Vulnerability%20Analysis-0a0e13?style=flat-square&logo=owasp&logoColor=4FD1C5)
-![CVSS](https://img.shields.io/badge/CVSS-0a0e13?style=flat-square&logo=cve&logoColor=4FD1C5)
-![OWASP](https://img.shields.io/badge/OWASP-0a0e13?style=flat-square&logo=owasp&logoColor=4FD1C5)
-
-**Software Engineering**<br>
-![OOP](https://img.shields.io/badge/OOP-0a0e13?style=flat-square&logo=cplusplus&logoColor=4FD1C5)
-![SRS](https://img.shields.io/badge/SRS-0a0e13?style=flat-square&logo=readthedocs&logoColor=4FD1C5)
-![UML](https://img.shields.io/badge/UML-0a0e13?style=flat-square&logo=diagramsdotnet&logoColor=4FD1C5)
-![Software Testing](https://img.shields.io/badge/Software%20Testing-0a0e13?style=flat-square&logo=pytest&logoColor=4FD1C5)
-
-**Tools**<br>
-![Git](https://img.shields.io/badge/Git-0a0e13?style=flat-square&logo=git&logoColor=4FD1C5)
-![GitHub](https://img.shields.io/badge/GitHub-0a0e13?style=flat-square&logo=github&logoColor=4FD1C5)
-![SFML](https://img.shields.io/badge/SFML-0a0e13?style=flat-square&logo=cplusplus&logoColor=4FD1C5)
-![MASM](https://img.shields.io/badge/MASM-0a0e13?style=flat-square&logo=intel&logoColor=4FD1C5)
-![Figma](https://img.shields.io/badge/Figma-0a0e13?style=flat-square&logo=figma&logoColor=4FD1C5)
-![Jira](https://img.shields.io/badge/Jira-0a0e13?style=flat-square&logo=jira&logoColor=4FD1C5)
-
-
-**AI and Algorithms**<br>
-![Data Structures](https://img.shields.io/badge/Data%20Structures-0a0e13?style=flat-square&logo=leetcode&logoColor=4FD1C5)
-![Pathfinding](https://img.shields.io/badge/Pathfinding-0a0e13?style=flat-square&logo=openstreetmap&logoColor=4FD1C5)
-![Generative AI](https://img.shields.io/badge/Generative%20AI-0a0e13?style=flat-square&logo=openai&logoColor=4FD1C5)
-
-**Cloud**<br>
-![AWS](https://img.shields.io/badge/AWS-0a0e13?style=flat-square&logo=amazonaws&logoColor=4FD1C5)
-![Cloud Security](https://img.shields.io/badge/Cloud%20Security-0a0e13?style=flat-square&logo=cloudflare&logoColor=4FD1C5)
-![Cost Management](https://img.shields.io/badge/Cost%20Management-0a0e13?style=flat-square&logo=amazonaws&logoColor=4FD1C5)
-
-**Security**<br>
-![Vulnerability Analysis](https://img.shields.io/badge/Vulnerability%20Analysis-0a0e13?style=flat-square&logo=owasp&logoColor=4FD1C5)
-![CVSS](https://img.shields.io/badge/CVSS-0a0e13?style=flat-square&logo=cve&logoColor=4FD1C5)
+![CVSS](https://img.shields.io/badge/CVSS-0a0e13?style=flat-square&logo=owasp&logoColor=4FD1C5)
 ![OWASP](https://img.shields.io/badge/OWASP-0a0e13?style=flat-square&logo=owasp&logoColor=4FD1C5)
 
 **Software Engineering**<br>
@@ -101,19 +70,30 @@ I'm especially interested in how software can be made more useful, reliable and 
 
 **Head, Al-Muhsineen Islamic Society**, NASTP Institute of Information Technology
 
-
 ## GitHub Stats
 
 <div align="center">
 
-![Rasib Arshad's GitHub Stats](https://github-readme-stats.vercel.app/api?username=rasibarshad-23&custom_title=Rasib+Arshad's+GitHub+Stats&show_icons=true&rank_icon=github&hide_border=true&bg_color=0a0e13&title_color=4FD1C5&icon_color=e8a33d&text_color=8c97a6)
+<table>
+<tr>
+<td width="50%" align="center">
 
-![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rasibarshad-23&layout=compact&langs_count=10&hide_border=true&bg_color=0a0e13&title_color=4FD1C5&text_color=8c97a6)
+<img src="https://github-readme-stats.vercel.app/api?username=rasibarshad-23&custom_title=GitHub+Stats&show_icons=true&rank_icon=github&hide_border=true&bg_color=0a0e13&title_color=4FD1C5&icon_color=e8a33d&text_color=8c97a6" width="100%" alt="GitHub Stats" />
 
-![Streak](https://streak-stats.demolab.com?user=rasibarshad-23&hide_border=true&background=0a0e13&ring=4FD1C5&fire=e8a33d&currStreakLabel=4FD1C5&sideLabels=8c97a6&currStreakNum=edf1f5&sideNums=edf1f5&dates=5b6472)
+</td>
+<td width="50%" align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rasibarshad-23&layout=compact&langs_count=10&hide_border=true&bg_color=0a0e13&title_color=4FD1C5&text_color=8c97a6" width="100%" alt="Most Used Languages" />
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<img src="https://streak-stats.demolab.com?user=rasibarshad-23&hide_border=true&background=0a0e13&ring=4FD1C5&fire=e8a33d&currStreakLabel=4FD1C5&sideLabels=8c97a6&currStreakNum=edf1f5&sideNums=edf1f5&dates=5b6472" width="90%" alt="GitHub Streak Stats" />
 
 </div>
-
 
 ## Contribution Snake
 
