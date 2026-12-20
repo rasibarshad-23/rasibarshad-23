@@ -1,120 +1,198 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=28&duration=3000&pause=800&color=4FD1C5&center=true&vCenter=true&width=600&lines=Muhammad+Rasib+Arshad;Software+Engineering+Student;Cloud+%7C+AI+%7C+Cybersecurity;One+build+at+a+time" alt="Typing SVG" />
+# Muhammad Rasib Arshad
 
-<img src="https://img.shields.io/badge/Location-Lahore%2C%20Pakistan-10161d?style=flat-square&labelColor=0a0e13&color=4FD1C5" alt="Location" />
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=500&size=21&duration=3000&pause=1000&color=4FD1C5&center=true&vCenter=true&width=600&lines=Software+Engineering+Student;Exploring+AI+%26+Cloud+Computing;Building+Practical+Software+Solutions" alt="Typing SVG" />
 
-<br/>
+<p>
+  <img src="https://img.shields.io/badge/Lahore-Pakistan-0a0e13?style=flat-square&logo=googlemaps&logoColor=4FD1C5" />
+  <img src="https://img.shields.io/badge/Software_Engineering-Student-0a0e13?style=flat-square&logo=academia&logoColor=4FD1C5" />
+</p>
 
-<a href="https://www.rasibarshad.tech">
-  <img src="https://img.shields.io/badge/Portfolio-View_my_work-0a0e13?style=for-the-badge&logo=vercel&logoColor=4FD1C5" alt="Portfolio" />
-</a>
-<a href="https://www.linkedin.com/in/rasib-arshad">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0a0e13?style=for-the-badge&logo=linkedin&logoColor=4FD1C5" alt="LinkedIn" />
-</a>
-<a href="mailto:rasibarshad01@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact_me-0a0e13?style=for-the-badge&logo=gmail&logoColor=e8a33d" alt="Email" />
-</a>
+<p>
+  <a href="https://www.rasibarshad.tech">
+    <img src="https://img.shields.io/badge/Portfolio-Visit_Website-4FD1C5?style=flat-square&logo=vercel&logoColor=black" />
+  </a>
+  <a href="https://www.linkedin.com/in/rasib-arshad">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0a0e13?style=flat-square&logo=linkedin&logoColor=4FD1C5" />
+  </a>
+  <a href="mailto:rasibarshad01@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-0a0e13?style=flat-square&logo=gmail&logoColor=4FD1C5" />
+  </a>
+</p>
 
 </div>
+
+---
 
 ## About Me
 
-I'm pursuing a **BS in Software Engineering** at the **NASTP Institute of Information Technology** (2024–2028). I enjoy turning theoretical concepts into practical systems, from low-level programming and operating systems to algorithms, software architecture and application development.
+I'm a Software Engineering student at **NASTP Institute of Information Technology**, interested in building practical software solutions and exploring emerging technologies.
 
-My interests include **Cloud Computing, Artificial Intelligence and Cybersecurity**. I'm continuously developing my technical foundations while exploring how software can become more efficient, reliable and secure.
+My interests include Artificial Intelligence, Cloud Computing, Operating Systems, and Software Development. I enjoy learning by building projects, collaborating with developers, and applying software engineering concepts to real-world problems.
 
-## Skills
+- Currently exploring **Artificial Intelligence and Cloud Computing**
+- Interested in **Systems Programming and Software Engineering**
+- Learning through academic projects and collaborative development
+- Always looking to improve my technical and problem-solving skills
 
-**Programming Languages**
+---
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=cpp,python,js,bash,html,css&theme=dark" alt="Programming Languages" />
+## Technical Skills
+
+### Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,python,js,bash,html,css&perline=8" height="24" />
 </p>
 
-**Operating Systems & Systems Programming**
+### Operating Systems & Systems Programming
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=linux,bash&theme=dark" alt="Operating Systems" />
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,bash&perline=4" height="24" />
 </p>
 
-![Process Management](https://img.shields.io/badge/Process_Management-0a0e13?style=flat-square&logo=linux&logoColor=4FD1C5)
-![CPU Scheduling](https://img.shields.io/badge/CPU_Scheduling-0a0e13?style=flat-square&logo=linux&logoColor=4FD1C5)
-![Multithreading](https://img.shields.io/badge/Multithreading-0a0e13?style=flat-square&logo=threads&logoColor=4FD1C5)
-![Synchronization](https://img.shields.io/badge/Synchronization-0a0e13?style=flat-square&logo=linux&logoColor=4FD1C5)
-![Memory Management](https://img.shields.io/badge/Memory_Management-0a0e13?style=flat-square&logo=linux&logoColor=4FD1C5)
-![Deadlock Handling](https://img.shields.io/badge/Deadlock_Handling-0a0e13?style=flat-square&logo=linux&logoColor=4FD1C5)
+`Process Management` · `CPU Scheduling` · `Multithreading` · `Process Synchronization` · `Memory Management` · `Deadlock Handling`
 
-**Data Structures, Algorithms & AI**
+### AI & Computer Science
 
-![Data Structures](https://img.shields.io/badge/Data_Structures-0a0e13?style=flat-square&logo=thealgorithms&logoColor=4FD1C5)
-![Algorithms](https://img.shields.io/badge/Algorithms-0a0e13?style=flat-square&logo=thealgorithms&logoColor=4FD1C5)
-![Pathfinding](https://img.shields.io/badge/Pathfinding-0a0e13?style=flat-square&logo=googlemaps&logoColor=4FD1C5)
-![Generative AI](https://img.shields.io/badge/Generative_AI-0a0e13?style=flat-square&logo=openai&logoColor=4FD1C5)
-
-**Cloud Computing**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=aws&theme=dark" alt="AWS" />
+<p>
+  <img src="https://skillicons.dev/icons?i=python&perline=4" height="24" />
 </p>
 
-![Cloud Security](https://img.shields.io/badge/Cloud_Security-0a0e13?style=flat-square&logo=icloud&logoColor=4FD1C5)
-![Cost Management](https://img.shields.io/badge/Cost_Management-0a0e13?style=flat-square&logo=amazonaws&logoColor=4FD1C5)
+`Artificial Intelligence` · `Data Structures` · `Algorithms` · `Problem Solving` · `Machine Learning Fundamentals`
 
-**Cybersecurity**
+### Cloud Computing
 
-![Vulnerability Analysis](https://img.shields.io/badge/Vulnerability_Analysis-0a0e13?style=flat-square&logo=dependabot&logoColor=4FD1C5)
-![CVSS](https://img.shields.io/badge/CVSS-0a0e13?style=flat-square&logo=hackthebox&logoColor=4FD1C5)
-![OWASP](https://img.shields.io/badge/OWASP-0a0e13?style=flat-square&logo=owasp&logoColor=4FD1C5)
-
-**Software Engineering**
-
-![OOP](https://img.shields.io/badge/OOP-0a0e13?style=flat-square&logo=codefactor&logoColor=4FD1C5)
-![SRS](https://img.shields.io/badge/SRS-0a0e13?style=flat-square&logo=readthedocs&logoColor=4FD1C5)
-![UML](https://img.shields.io/badge/UML-0a0e13?style=flat-square&logo=diagramsdotnet&logoColor=4FD1C5)
-![Requirements Engineering](https://img.shields.io/badge/Requirements_Engineering-0a0e13?style=flat-square&logo=readthedocs&logoColor=4FD1C5)
-![Software Testing](https://img.shields.io/badge/Software_Testing-0a0e13?style=flat-square&logo=testinglibrary&logoColor=4FD1C5)
-
-**Frameworks & Tools**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,vite,git,github,figma&theme=dark" alt="Frameworks and Tools" />
+<p>
+  <img src="https://skillicons.dev/icons?i=aws&perline=4" height="24" />
 </p>
 
-![SFML](https://img.shields.io/badge/SFML-0a0e13?style=flat-square&logo=sfml&logoColor=4FD1C5)
-![MASM](https://img.shields.io/badge/MASM-0a0e13?style=flat-square&logo=visualstudio&logoColor=4FD1C5)
-![Jira](https://img.shields.io/badge/Jira-0a0e13?style=flat-square&logo=jira&logoColor=4FD1C5)
-![GCC](https://img.shields.io/badge/GCC-0a0e13?style=flat-square&logo=gnu&logoColor=4FD1C5)
-![GNU Make](https://img.shields.io/badge/GNU_Make-0a0e13?style=flat-square&logo=gnu&logoColor=4FD1C5)
+`Cloud Fundamentals` · `Cloud Security` · `Cloud Cost Management`
 
-## Featured Work
+### Cybersecurity
 
-| Project | What it does |
-| --- | --- |
-| **[Vault Management System](https://github.com/fatima-batool631/vault-system-asm)** | Offline vault built in x86 Assembly (MASM) with PIN and backup-code authentication, XOR-based data protection, attempt limiting and binary file storage. |
-| **[Autonomous Drone Simulator](https://github.com/Moosa0320/AI-DSA)** | Interactive C++ and SFML simulation of autonomous navigation, target prioritization and obstacle avoidance using graph algorithms and classic data structures. |
-| **[SVRAS: Software Vulnerability and Risk Analysis System](https://www.rasibarshad.tech/#work)** | Requirements engineering project for vulnerability analysis, with MoSCoW prioritization, an IEEE-style SRS, UML models and requirements traceability. |
-| **[NIIT OS Simulator (OS-OEL)](https://github.com/rasibarshad-23/NIIT-OS-Simulator-OS-OEL-)** | C++17-based operating systems simulator implementing CPU scheduling, process management, multithreading, synchronization, deadlock handling, memory allocation and disk scheduling algorithms. |
-| **[Rasib Portfolio](https://www.rasibarshad.tech)** · [Source Code](https://github.com/rasibarshad-23/rasib-portfolio) | Personal developer portfolio built with React and Vite, showcasing projects, technical skills, academic work and professional profile through a responsive website. |
+`Vulnerability Analysis` · `CVSS` · `OWASP` · `Security Assessment`
 
-## Leadership
+### Software Engineering
 
-**Head, Al-Muhsineen Islamic Society**, NASTP Institute of Information Technology
+`Object-Oriented Programming` · `Software Requirements` · `UML` · `Software Testing` · `Agile Development`
 
-## GitHub Stats
+### Frameworks & Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,vite,git,github,figma,vscode&perline=8" height="24" />
+</p>
+
+`SFML` · `MASM` · `Jira` · `GCC` · `GNU Make`
+
+---
+
+## Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Vault Management System
+
+A collaborative Assembly Language project focused on implementing a vault management system.
+
+**Technologies:** Assembly Language, MASM
+
+[View Repository](https://github.com/fatima-batool631/vault-system-asm)
+
+</td>
+<td width="50%" valign="top">
+
+### Autonomous Drone Simulator
+
+A collaborative project exploring autonomous drone simulation and algorithmic concepts.
+
+**Technologies:** Python, Data Structures & Algorithms
+
+[View Repository](https://github.com/Moosa0320/AI-DSA)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### SVRAS
+
+Software Vulnerability and Risk Analysis System designed to analyze software vulnerabilities and assess associated security risks.
+
+**Focus:** NVD API, CVSS, OWASP
+
+[View Project](https://www.rasibarshad.tech/#work)
+
+</td>
+<td width="50%" valign="top">
+
+### NIIT OS Simulator
+
+An Operating Systems project demonstrating core OS concepts through process management, scheduling, synchronization, and memory management.
+
+**Technologies:** C++, Operating Systems
+
+[View Repository](https://github.com/rasibarshad-23/NIIT-OS-Simulator-OS-OEL-)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### Rasib Portfolio
+
+A personal portfolio website showcasing projects, technical skills, certifications, and professional background.
+
+**Technologies:** React, Vite, CSS
+
+[Live Website](https://www.rasibarshad.tech) · [Source Code](https://github.com/rasibarshad-23/rasib-portfolio)
+
+</td>
+<td width="50%" valign="top">
+
+### More Projects
+
+Explore my GitHub repositories for academic projects, collaborative work, experiments, and development.
+
+[Explore GitHub](https://github.com/rasibarshad-23?tab=repositories)
+
+</td>
+</tr>
+</table>
+
+---
+
+## Leadership & Activities
+
+**Head — Al-Muhsineen Islamic Society**
+
+NASTP Institute of Information Technology
+
+Leading society activities and contributing to the planning and organization of educational and community-focused events.
+
+---
+
+## GitHub Statistics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=rasibarshad-23&show_icons=true&hide_border=true&bg_color=0a0e13&title_color=4FD1C5&icon_color=e8a33d&text_color=8c97a6" alt="GitHub Stats" />
+<img height="150" src="https://github-readme-stats.vercel.app/api?username=rasibarshad-23&show_icons=true&hide_border=true&bg_color=0a0e13&title_color=4FD1C5&icon_color=e8a33d&text_color=c9d1d9&rank_icon=github" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rasibarshad-23&layout=compact&langs_count=8&hide_border=true&bg_color=0a0e13&title_color=4FD1C5&text_color=8c97a6" alt="Top Languages" />
+<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rasibarshad-23&layout=compact&hide_border=true&bg_color=0a0e13&title_color=4FD1C5&text_color=c9d1d9" />
 
-<img src="https://streak-stats.demolab.com?user=rasibarshad-23&hide_border=true&background=0a0e13&ring=4FD1C5&fire=e8a33d&currStreakLabel=4FD1C5&sideLabels=8c97a6&currStreakNum=edf1f5&sideNums=edf1f5&dates=5b6472" alt="GitHub Streak" />
+<img width="70%" src="https://streak-stats.demolab.com?user=rasibarshad-23&hide_border=true&background=0a0e13&ring=4FD1C5&fire=e8a33d&currStreakLabel=4FD1C5&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=888888" />
 
 </div>
 
-## Contribution Snake
+---
+
+## Contribution Activity
 
 <div align="center">
 
@@ -122,8 +200,12 @@ My interests include **Cloud Computing, Artificial Intelligence and Cybersecurit
 
 </div>
 
+---
+
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=rasibarshad-23&label=Profile+views&color=4FD1C5&style=flat-square" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=rasibarshad-23&style=flat-square&color=4FD1C5&label=PROFILE+VIEWS" />
+
+**Building. Learning. Improving.**
 
 </div>
